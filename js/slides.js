@@ -11,13 +11,13 @@ slides.forEach((slide, index) => {
 
 // Tempo individual de cada slide (milissegundos)
 const tempos = [
-  3000, // Slide 1 - Logo
-  5000, // Slide 2 - Chamada comercial + maquininha
-  7000, // Slide 3 - Tabela pequena
+  5000, // Slide 1 - Logo
+  7000, // Slide 2 - Chamada comercial + maquininha
+  10000, // Slide 3 - Tabela pequena
   8000, // Slide 4 - Tabela + imagens
   4000, // Slide 5 - 100k
   5000, // Slide 6 - Receba 10k
-  4000, // Slide 7 - Benefícios
+  5000, // Slide 7 - Benefícios
   8000, // Slide 8 - WhatsApp final
 ];
 
